@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Minuman - MilCup</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-coffee-50 text-coffee-900"> 
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-coffee-700 text-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <div class="flex items-center space-x-3">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center space-x-2">
+          <img src="img/milcup.png" alt="milcup" class="w-20">
+        </a>
+      </div>
+    
+        <!-- Desktop Menu -->
+        <ul class="hidden md:flex space-x-8 font-medium items-center">
+            <li><a href="index.html" class="hover:text-coffee-300">Home</a></li>
+            <li><a href="about.html" class="hover:text-coffee-300">Tentang Kami</a></li>
+            <!-- Dropdown -->
+            <li class="relative">
+            <button id="dropdown-btn" class="hover:text-coffee-300 focus:outline-none">Menu</button>
+            <div id="dropdown-menu" class="hidden absolute bg-white text-coffee-800 rounded-md mt-2 shadow-md">
+                <a href="makanan.html" class="block px-4 py-2 hover:bg-coffee-100">Makanan</a>
+                <a href="minuman.html" class="block px-4 py-2 hover:bg-coffee-100">Minuman</a>
+            </div>
+            </li>
+        </ul>
+    
+        <!-- Hamburger -->
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+        </div>
+    
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden bg-coffee-700 text-white flex flex-col space-y-2 p-4">
+        <a href="index.html" class="hover:text-coffee-300">Home</a>
+        <a href="about.html" class="hover:text-coffee-300">Tentang Kami</a>
+        <a href="makanan.html" class="hover:text-coffee-300">Makanan</a>
+        <a href="minuman.html" class="hover:text-coffee-300">Minuman</a>
+        </div>
+  </nav>
+  
+  <!-- Tentang Kami -->
+<section id="tentang" class="bg-coffee-100 w-full py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 data-aos="fade-in" class="text-3xl font-bold text-center text-coffee-800 pt-10 pb-16">Tentang Kami</h2>
+  
+      <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
+        <!-- Gambar -->
+        <div data-aos="fade-right" class="md:w-1/2">
+          <img src="img/upscalemedia-transformed.jpeg" alt="Tentang MilCup" class="rounded-xl shadow-lg w-full object-cover">
+        </div>
+  
+        <!-- Teks -->
+        <div data-aos="fade-left" class="md:w-1/2 text-center md:text-left">
+          <p class="text-lg text-gray-700 leading-relaxed mb-4">
+            <span class="font-semibold text-coffee-800">MilCup Coffee</span> adalah kafe yang menghadirkan
+            berbagai pilihan kopi premium dari biji pilihan yang diseduh dengan penuh cinta.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed mb-4">
+            Kami mengutamakan kenyamanan pelanggan dengan suasana tenang, hangat, dan pelayanan penuh senyum.
+            Setiap tegukan kopi kami diciptakan untuk menghadirkan momen istimewa di hari Anda.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed">
+            Nikmati waktu santai Anda bersama secangkir kebahagiaan di <strong>MilCup</strong> ☕
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Mengapa Memilih Produk Kami -->
+  <section id="mengapa" class="w-full py-20 bg-coffee-100">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center gap-10">
+      
+      <!-- Teks -->
+      <div data-aos="fade-right" class="md:w-1/2 text-center md:text-left">
+        <h2 class="text-3xl font-bold text-coffee-800 mb-6">Mengapa Memilih Produk Kami?</h2>
+        <p class="text-lg text-gray-700 leading-relaxed mb-4">
+          Kami percaya bahwa setiap cangkir kopi adalah karya seni. Mulai dari pemilihan biji terbaik,
+          proses sangrai yang teliti, hingga penyajian yang penuh cinta — semuanya kami lakukan
+          untuk menghadirkan rasa yang tak terlupakan.
+        </p>
+        <p class="text-lg text-gray-700 leading-relaxed">
+          Produk kami tidak hanya tentang kopi, tetapi tentang pengalaman.
+          Setiap tegukan memberikan cerita, aroma, dan kehangatan yang membuat hari Anda lebih bermakna.
+        </p>
+      </div>
+  
+      <!-- Gambar -->
+      <div data-aos="fade-left" class="md:w-1/2">
+        <img src="img/beans.jpg" alt="Mengapa Memilih Produk Kami" class="rounded-xl shadow-lg w-full object-cover">
+      </div>
+    </div>
+  </section>
+  
+
+<!-- Footer -->
+<footer class="bg-coffee-700 text-white text-center py-6 flex flex-col items-center space-y-3">
+    <a href="https://instagram.com" target="_blank" class="hover:opacity-80 transition">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram"
+        class="w-6 h-6 filter invert">
+    </a>
+    <p>&copy; 2025 MilCup Coffee. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <!-- AOS Animation JS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // durasi animasi (ms)
+    once: true,     // animasi hanya muncul sekali
+  });
+</script>
+
+</body>
+</html>

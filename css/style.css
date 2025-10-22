@@ -1,0 +1,57 @@
+/* Warna tema cokelat */
+:root {
+    --coffee-50: #f4ede4;
+    --coffee-100: #e7d7c9;
+    --coffee-500: #8b5e3c;
+    --coffee-600: #6f4a2f;
+    --coffee-700: #4b2e14;
+    --coffee-800: #3a2410;
+    --coffee-900: #24150a;
+  }
+  
+    .bg-coffee-50 { background-color: var(--coffee-50); }
+    .bg-coffee-100 { background-color: var(--coffee-100); }
+    .bg-coffee-500 { background-color: var(--coffee-500); }
+    .bg-coffee-600 { background-color: var(--coffee-600); }
+    .bg-coffee-700 { background-color: var(--coffee-700); }
+    .bg-coffee-50 { background-color: #f8f5f2; }
+    .bg-coffee-100 { background-color: #eaddd2; }
+    .bg-coffee-500 { background-color: #8b5e3c; }
+    .bg-coffee-600 { background-color: #744b2c; }
+    .bg-coffee-700 { background-color: #5c3a20; }
+    .text-coffee-800 { color: #4b2e16; }
+    .text-coffee-900 { color: #2d1a0c; }
+    .hover\:bg-coffee-100:hover { background-color: #eaddd2; }
+    .hover\:bg-coffee-600:hover { background-color: #744b2c; }
+    .hover\:text-coffee-300:hover { color: #d1b9a1; }
+    .text-coffee-900 { color: var(--coffee-900); }
+    .text-coffee-800 { color: var(--coffee-800); }
+    .text-coffee-700 { color: var(--coffee-700); }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+/* Animasi muncul halus */
+.fade-slide {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease-out;
+  }
+  
+  .fade-slide.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  nav {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    box-sizing: border-box;
+  }
+  
+  nav img {
+    display: block;
+  }
+  
+  

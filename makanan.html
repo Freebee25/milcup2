@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Makanan - MilCup</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-coffee-50 text-coffee-900">
+
+<!-- Navbar -->
+<nav class="fixed top-0 left-0 w-full bg-coffee-700 text-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <div class="flex items-center space-x-3">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center space-x-2">
+            <img src="img/milcup.png" alt="milcup" class="w-20">
+          </a>
+      </div>
+  
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-8 font-medium items-center">
+        <li><a href="index.html" class="hover:text-coffee-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-coffee-300">Tentang Kami</a></li>
+        <!-- Dropdown -->
+        <li class="relative">
+        <button id="dropdown-btn" class="hover:text-coffee-300 focus:outline-none">Menu</button>
+        <div id="dropdown-menu" class="hidden absolute bg-white text-coffee-800 rounded-md mt-2 shadow-md">
+            <a href="makanan.html" class="block px-4 py-2 hover:bg-coffee-100">Makanan</a>
+            <a href="minuman.html" class="block px-4 py-2 hover:bg-coffee-100">Minuman</a>
+        </div>
+        </li>
+    </ul>
+
+    <!-- Hamburger -->
+    <button id="menu-btn" class="md:hidden focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+    </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden bg-coffee-700 text-white flex flex-col space-y-2 p-4">
+    <a href="index.html" class="hover:text-coffee-300">Home</a>
+    <a href="about.html" class="hover:text-coffee-300">Tentang Kami</a>
+    <a href="makanan.html" class="hover:text-coffee-300">Makanan</a>
+    <a href="minuman.html" class="hover:text-coffee-300">Minuman</a>
+    </div>
+  </nav>
+  
+  <!-- Menu Makanan -->
+  <section class="pt-28 pb-16 bg-coffee-100">
+    <div class="max-w-6xl mx-auto px-4">
+      <h1 class="text-4xl font-bold text-center text-coffee-800 mb-12">Menu Makanan</h1>
+  
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Roti Bakar -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/roti-bakar.png" alt="Roti Bakar" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Roti Bakar</h2>
+            <p class="text-gray-600">Roti bakar hangat dengan selai cokelat dan keju.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 20.000</p>
+          </div>
+        </div>
+  
+        <!-- Pisang Goreng -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/pisang-goreng.png" alt="Pisang Goreng" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Pisang Goreng</h2>
+            <p class="text-gray-600">Pisang goreng renyah dengan gula dan madu alami.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 18.000</p>
+          </div>
+        </div>
+  
+        <!-- Croissant -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/croisant.png" alt="Croissant" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Croissant</h2>
+            <p class="text-gray-600">Roti khas Prancis lembut dengan mentega premium.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 25.000</p>
+          </div>
+        </div>
+  
+        <!-- Kentang Goreng -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/kentang-goreng.png" alt="Kentang Goreng" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Kentang Goreng</h2>
+            <p class="text-gray-600">Kentang goreng renyah dengan saus keju pilihan.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 22.000</p>
+          </div>
+        </div>
+  
+        <!-- Donat -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/donat.png" alt="Donat" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Donat</h2>
+            <p class="text-gray-600">Donat lembut dengan topping gula halus atau cokelat.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 15.000</p>
+          </div>
+        </div>
+  
+        <!-- Otak-otak -->
+        <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition fade-slide">
+          <img src="img/otak-otak.png" alt="Otak-otak" class="w-full h-56 object-cover">
+          <div class="p-5 text-center">
+            <h2 class="text-xl font-bold text-coffee-800 mb-2">Otak-otak</h2>
+            <p class="text-gray-600">Otak-otak ikan bakar khas dengan bumbu kacang pedas.</p>
+            <p class="text-coffee-600 font-semibold mt-2">Rp 17.000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>  
+
+  <!-- Footer -->
+<footer class="bg-coffee-700 text-white text-center py-6 flex flex-col items-center space-y-3">
+    <a href="https://instagram.com" target="_blank" class="hover:opacity-80 transition">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram"
+        class="w-6 h-6 filter invert">
+    </a>
+    <p>&copy; 2025 MilCup Coffee. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
